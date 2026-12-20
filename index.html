@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>RVG Office Suite — Offline-First Office, PDF & OCR Studio (v1.0.0)</title>
+    <link rel="icon" type="image/png" href="assets/favicon-32x32.png" />
     <meta
       name="description"
       content="Write documents, build spreadsheets, design presentations, edit PDFs, and run offline OCR locally on Android and Windows. 100% offline-first by RVG Productions TCUL (SRRS Groups)."
@@ -92,16 +93,51 @@
         letter-spacing: -0.02em;
       }
 
-      .brand-mark {
-        width: 34px;
-        height: 34px;
+      .brand-logo {
+        width: 36px;
+        height: 36px;
         border-radius: 10px;
-        display: grid;
-        place-items: center;
-        background: linear-gradient(135deg, var(--accent), var(--accent-3));
-        font-weight: 800;
-        font-size: 0.95rem;
-        box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+        object-fit: cover;
+        box-shadow: 0 6px 20px rgba(59, 130, 246, 0.35);
+      }
+
+      .hero-logos {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 18px;
+      }
+
+      .hero-app-logo {
+        width: 68px;
+        height: 68px;
+        border-radius: 18px;
+        object-fit: cover;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        box-shadow: 0 14px 36px rgba(59, 130, 246, 0.35);
+      }
+
+      .hero-studio-logo {
+        width: 52px;
+        height: 52px;
+        border-radius: 14px;
+        object-fit: cover;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
+      }
+
+      .foot-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .foot-studio-logo {
+        width: 44px;
+        height: 44px;
+        border-radius: 10px;
+        object-fit: cover;
+        border: 1px solid var(--border);
       }
 
       .nav-links {
@@ -501,7 +537,7 @@
       <header>
         <nav class="nav">
           <a class="brand" href="#">
-            <span class="brand-mark">R</span>
+            <img src="assets/rvg-office-logo.png" alt="RVG Office Suite" class="brand-logo" />
             <span>RVG Office Suite</span>
           </a>
           <div class="nav-links">
@@ -516,6 +552,11 @@
 
       <main>
         <section class="hero">
+          <div class="hero-logos">
+            <img src="assets/rvg-office-logo.png" alt="RVG Office Suite Logo" class="hero-app-logo" />
+            <img src="assets/rvg-productions-tcul.png" alt="RVG Productions TCUL" class="hero-studio-logo" />
+          </div>
+          <br />
           <div class="pill">
             <span class="dot"></span>
             v1.0.0 Released • Android &amp; Windows • 100% Offline-First
@@ -691,9 +732,12 @@
 
       <footer id="support">
         <div class="foot-grid">
-          <div>
-            <strong>RVG Office Suite v1.0.0</strong>
-            <div>Published by RVG Productions TCUL (SRRS Groups)</div>
+          <div class="foot-brand">
+            <img src="assets/rvg-productions-tcul.png" alt="RVG Productions TCUL" class="foot-studio-logo" />
+            <div>
+              <strong>RVG Office Suite v1.0.0</strong>
+              <div>Published by RVG Productions TCUL (SRRS Groups)</div>
+            </div>
           </div>
           <div class="foot-links">
             <a href="mailto:rvghelpcentre@gmail.com">Help &amp; Transaction Support</a>
